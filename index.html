@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KT Cleaning Solutions offers affordable mattress, couch, carpet, rug and car-seat cleaning in Boksburg, Gauteng.">
+  <meta name="theme-color" content="#073b78">
+  <title>KT Cleaning Solutions | Upholstery & Mattress Cleaning</title>
+  <style>
+    :root {
+      --navy: #073b78;
+      --blue: #0b4a91;
+      --yellow: #ffda45;
+      --ink: #172334;
+      --muted: #607086;
+      --paper: #ffffff;
+      --soft: #f3f7fc;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--paper);
+      font-family: Arial, Helvetica, sans-serif; line-height: 1.6;
+    }
+    a { color: inherit; }
+    .topbar {
+      background: var(--navy); color: white; padding: 13px 6%;
+      display: flex; justify-content: space-between; align-items: center; gap: 18px;
+      font-size: .92rem;
+    }
+    .topbar a { text-decoration: none; font-weight: 700; }
+    header {
+      background: linear-gradient(125deg, #052f63, var(--navy) 65%, #0b4a91);
+      color: white; overflow: hidden; position: relative;
+    }
+    nav {
+      max-width: 1160px; margin: auto; padding: 22px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .brand { font-size: 1.05rem; font-weight: 800; letter-spacing: .08em; }
+    .navlinks { display: flex; gap: 24px; align-items: center; }
+    .navlinks a { color: white; text-decoration: none; font-size: .94rem; }
+    .hero {
+      max-width: 1160px; margin: auto; padding: 65px 24px 92px;
+      display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: 42px;
+    }
+    .eyebrow { color: var(--yellow); letter-spacing: .28em; font-size: .9rem; font-weight: 700; }
+    h1 { font-size: clamp(2.8rem, 6vw, 5.6rem); line-height: .98; margin: 15px 0 22px; letter-spacing: -.045em; }
+    .hero p { color: #e7effa; font-size: 1.15rem; max-width: 560px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 28px; }
+    .btn {
+      display: inline-block; border-radius: 5px; padding: 13px 21px;
+      text-decoration: none; font-weight: 800; transition: transform .2s, opacity .2s;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: .92; }
+    .btn-yellow { background: var(--yellow); color: #102b4b; }
+    .btn-outline { border: 2px solid white; color: white; }
+    .hero-photo {
+      background: white; padding: 10px; border-radius: 18px;
+      box-shadow: 0 20px 55px #001a3b66; transform: rotate(1deg);
+    }
+    .hero-photo img { display: block; width: 100%; border-radius: 11px; }
+    .wave { height: 18px; background: var(--yellow); }
+    section { padding: 76px 24px; }
+    .wrap { max-width: 1100px; margin: auto; }
+    .section-kicker { color: var(--blue); font-weight: 800; letter-spacing: .15em; text-transform: uppercase; font-size: .8rem; }
+    h2 { color: var(--navy); font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; margin: 8px 0 16px; }
+    .intro { max-width: 680px; color: var(--muted); }
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 17px; margin-top: 34px; }
+    .service {
+      background: var(--soft); padding: 25px 20px; border-radius: 12px;
+      border-bottom: 4px solid var(--yellow);
+    }
+    .service .symbol { font-size: 1.8rem; }
+    .service h3 { color: var(--navy); margin: 10px 0 6px; font-size: 1.08rem; }
+    .service p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .pricing { background: var(--soft); }
+    .price-layout { display: grid; grid-template-columns: 1fr .8fr; gap: 40px; align-items: start; }
+    .price-list { background: white; border-radius: 14px; padding: 24px; box-shadow: 0 8px 28px #0b37620d; }
+    .price-row { display: flex; justify-content: space-between; gap: 18px; padding: 13px 0; border-bottom: 1px solid #e7edf4; }
+    .price-row:last-child { border: 0; }
+    .price-row strong { color: var(--navy); white-space: nowrap; }
+    .note { color: var(--muted); font-size: .9rem; margin-top: 16px; }
+    .quote-card { background: var(--navy); color: white; border-radius: 14px; padding: 30px; }
+    .quote-card h3 { font-size: 1.7rem; line-height: 1.15; margin-top: 0; }
+    .quote-card p { color: #e3edf9; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; align-items: center; }
+    .checklist { list-style: none; padding: 0; }
+    .checklist li { margin: 12px 0; }
+    .checklist li::before { content: "✓"; color: #0b8a58; font-weight: 900; margin-right: 10px; }
+    .contact { background: var(--navy); color: white; }
+    .contact h2 { color: white; }
+    .contact .section-kicker { color: var(--yellow); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 35px; align-items: center; }
+    .contact-details { font-size: 1.08rem; }
+    .contact-details a { color: var(--yellow); text-decoration: none; font-weight: 800; }
+    .contact-box { background: white; color: var(--ink); padding: 26px; border-radius: 12px; }
+    .contact-box label { display: block; font-weight: 700; margin: 12px 0 5px; }
+    .contact-box input, .contact-box textarea {
+      width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit;
+    }
+    .contact-box textarea { min-height: 100px; resize: vertical; }
+    .contact-box button {
+      border: 0; cursor: pointer; margin-top: 15px; width: 100%;
+      background: var(--yellow); color: #102b4b; padding: 14px; border-radius: 6px;
+      font-weight: 800; font-size: 1rem;
+    }
+    footer { background: #04264f; color: #d7e4f4; text-align: center; padding: 22px; font-size: .9rem; }
+    .whatsapp-float {
+      position: fixed; right: 20px; bottom: 20px; z-index: 10;
+      background: #20bd65; color: white; padding: 13px 18px; border-radius: 50px;
+      text-decoration: none; font-weight: 800; box-shadow: 0 6px 22px #0003;
+    }
+    @media (max-width: 800px) {
+      .hero, .price-layout, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .hero { padding-top: 42px; }
+      .hero-photo { max-width: 480px; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .navlinks { gap: 12px; }
+    }
+    @media (max-width: 520px) {
+      .topbar { justify-content: center; text-align: center; flex-wrap: wrap; }
+      nav { align-items: flex-start; flex-direction: column; }
+      .navlinks { flex-wrap: wrap; }
+      .services-grid { grid-template-columns: 1fr; }
+      section { padding: 55px 20px; }
+      .hero { padding-left: 20px; padding-right: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>Serving Boksburg, Gauteng</span>
+    <a href="tel:+27609511679">Call us: 060 951 1679</a>
+  </div>
+
+  <header id="home">
+    <nav>
+      <div class="brand">KT CLEANING SOLUTIONS</div>
+      <div class="navlinks">
+        <a href="#services">Services</a>
+        <a href="#prices">Prices</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">FRESH • CLEAN • COMFORTABLE</div>
+        <h1>PROFESSIONAL<br>UPHOLSTERY<br>CLEANING</h1>
+        <p>Reliable, thorough and affordable cleaning for mattresses, couches, carpets, rugs and car seats.</p>
+        <div class="actions">
+          <a class="btn btn-yellow" href="https://wa.me/27609511679?text=Hi%20KT%20Cleaning%20Solutions%2C%20I%27d%20like%20a%20cleaning%20quote.">Get a free quote</a>
+          <a class="btn btn-outline" href="#services">Explore services</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/kt-cleaning-flyer.webp" alt="KT Cleaning Solutions service flyer showing mattress cleaning and prices">
+      </div>
+    </div>
+    <div class="wave"></div>
+  </header>
+
+  <main>
+    <section id="services">
+      <div class="wrap">
+        <div class="section-kicker">What we clean</div>
+        <h2>Our cleaning services</h2>
+        <p class="intro">Give your home or vehicle a fresh feel with practical upholstery and fabric-cleaning services.</p>
+        <div class="services-grid">
+          <article class="service"><div class="symbol">🛏️</div><h3>Mattress cleaning</h3><p>Cleaning for single, three-quarter, double and king-size beds.</p></article>
+          <article class="service"><div class="symbol">🛋️</div><h3>Couch & sofa cleaning</h3><p>Refresh your upholstered seating, one seat at a time.</p></article>
+          <article class="service"><div class="symbol">🧽</div><h3>Carpet & rug cleaning</h3><p>Cleaning for household carpets and rugs.</p></article>
+          <article class="service"><div class="symbol">🚗</div><h3>Car seats & detailing</h3><p>Ask us for a quotation based on your vehicle.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="prices">
+      <div class="wrap price-layout">
+        <div>
+          <div class="section-kicker">Straightforward pricing</div>
+          <h2>Price list</h2>
+          <p class="intro">Starting prices are shown below. Final pricing may depend on the condition, size and level of cleaning required.</p>
+          <div class="price-list">
+            <div class="price-row"><span>Single bed</span><strong>From R150</strong></div>
+            <div class="price-row"><span>¾ bed</span><strong>From R200</strong></div>
+            <div class="price-row"><span>Double bed</span><strong>From R250</strong></div>
+            <div class="price-row"><span>King bed</span><strong>From R300</strong></div>
+            <div class="price-row"><span>Extra charge for extreme dirt</span><strong>R70</strong></div>
+            <div class="price-row"><span>Sofa cleaning</span><strong>R80 per seat</strong></div>
+            <div class="price-row"><span>Carpet cleaning</span><strong>From R150</strong></div>
+            <div class="price-row"><span>Car seats / detailing</span><strong>On quotation</strong></div>
+          </div>
+          <p class="note">Prices are in South African rand (ZAR). Please confirm the final price with us before booking.</p>
+        </div>
+        <aside class="quote-card">
+          <h3>Not sure what your item will cost?</h3>
+          <p>Send us a WhatsApp message with the item you need cleaned and, if possible, a photo. We’ll help you with a quotation.</p>
+          <a class="btn btn-yellow" href="https://wa.me/27609511679?text=Hi%2C%20please%20help%20me%20with%20a%20cleaning%20quotation.">Request a quotation</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="section-kicker">Why choose us</div>
+          <h2>A cleaner space starts here</h2>
+          <p class="intro">KT Cleaning Solutions provides affordable cleaning services for homes and businesses in Boksburg, Gauteng. We focus on careful work, clear communication and convenient quotations.</p>
+        </div>
+        <ul class="checklist">
+          <li>Affordable starting prices</li>
+          <li>Home and business upholstery cleaning</li>
+          <li>Mattresses, sofas, carpets and car seats</li>
+          <li>Easy booking by phone or WhatsApp</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="section-kicker">Get in touch</div>
+          <h2>Book your cleaning</h2>
+          <div class="contact-details">
+            <p><strong>KT Cleaning Solutions</strong></p>
+            <p>📍 Boksburg, Gauteng, South Africa</p>
+            <p>☎ <a href="tel:+27609511679">060 951 1679</a></p>
+            <p>WhatsApp us for bookings, questions and quotations.</p>
+            <a class="btn btn-yellow" href="https://wa.me/27609511679?text=Hi%20KT%20Cleaning%20Solutions%2C%20I%27d%20like%20to%20make%20a%20booking.">Chat on WhatsApp</a>
+          </div>
+        </div>
+        <form class="contact-box" id="quoteForm">
+          <h3>Request a quote</h3>
+          <p>Complete this form and it will open a WhatsApp message for you to send.</p>
+          <label for="customerName">Your name</label>
+          <input id="customerName" name="customerName" required placeholder="Enter your name">
+          <label for="service">What needs cleaning?</label>
+          <input id="service" name="service" required placeholder="e.g. Double mattress, 6-seat couch">
+          <label for="message">More details (optional)</label>
+          <textarea id="message" name="message" placeholder="Tell us about the item or your preferred date"></textarea>
+          <button type="submit">Send quote request on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> KT Cleaning Solutions. Boksburg, Gauteng.</footer>
+  <a class="whatsapp-float" href="https://wa.me/27609511679" aria-label="Chat with KT Cleaning Solutions on WhatsApp">WhatsApp us</a>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("quoteForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const name = document.getElementById("customerName").value.trim();
+      const service = document.getElementById("service").value.trim();
+      const details = document.getElementById("message").value.trim();
+      const message = `Hi KT Cleaning Solutions. My name is ${name}. I need a quote for: ${service}. ${details}`;
+      window.open("https://wa.me/27609511679?text=" + encodeURIComponent(message), "_blank");
+    });
+  </script>
+</body>
+</html>
