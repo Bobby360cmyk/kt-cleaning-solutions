@@ -1,0 +1,4 @@
+# KT Cleaning Solutions is a plain static HTML site (no framework, no package
+# manager, no build step). Netlify publishes the site folder as-is.
+[build]
+  publish = "KT-Cleaning-Website"
